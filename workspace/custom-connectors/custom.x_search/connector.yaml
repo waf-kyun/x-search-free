@@ -1,0 +1,6 @@
+id: "custom.x_search"
+title: "X Search (free, no account)"
+description: "Search public X (Twitter) posts, buzz trends and popular tweets without an X account, through Yahoo! Realtime Search and FxTwitter, and discover topics around seed keywords."
+include_in_prompt: true
+require_auth: false
+aliases: ["Twitter", "X", "ツイッター", "ツイート検索", "Yahooリアルタイム", "FxTwitter"]

@@ -1,0 +1,5 @@
+name: "x_search_free"
+title: "X Search Free"
+description: "Search public X (Twitter) posts and discover current topics around seed keywords without an X account, using Yahoo! Realtime Search trends, popular tweets and FxTwitter verification. Use when the user asks what is being talked about on X or Twitter, wants recommended or popular tweets, or wants topics picked up automatically."
+category: "Work and knowledge"
+include_in_prompt: true

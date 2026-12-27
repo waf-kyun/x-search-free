@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+state.json
+workspace/custom-connectors/custom.x_search/state.json
